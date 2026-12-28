@@ -20,7 +20,7 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/", indexRouter);
-app.use("/users", checkAuth, usersRouter);
+app.use("/users", usersRouter);
 app.use("/catways", checkAuth, catwaysRouter);
 app.use("/catways/:id/reservations", checkAuth, reservationsRouter);
 module.exports = app;
