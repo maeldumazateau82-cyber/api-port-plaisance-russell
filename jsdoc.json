@@ -1,0 +1,16 @@
+{
+  "source": {
+    "include": ["routes", "models", "middlewares", "app.js"],
+    "includePattern": ".+\\.js$",
+    "exclude": ["node_modules", "public/docs"]
+  },
+  "opts": {
+    "destination": "./public/docs",
+    "recurse": true
+  },
+  "templates": {
+    "default": {
+      "outputSourceFiles": false
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestion des catways</title>
+  </head>
+  <body>
+    <h1>Gestion des catways</h1>
+
+    <a href="/dashboard.html">Retour au tableau de bord</a>
+
+    <h2>Ajouter un catway</h2>
+
+    <form id="catwayForm">
+      <label for="number">Numéro :</label>
+      <input type="number" id="number" required />
+
+      <label for="type">Type :</label>
+      <select id="type">
+        <option value="long">Long</option>
+        <option value="short">Short</option>
+      </select>
+
+      <label for="state">État :</label>
+      <input type="text" id="state" required />
+
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <p id="message"></p>
+
+    <h2>Liste des catways</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Numéro</th>
+          <th>Type</th>
+          <th>État</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="catwayList"></tbody>
+    </table>
+
+    <script src="catways.js"></script>
+  </body>
+</html>

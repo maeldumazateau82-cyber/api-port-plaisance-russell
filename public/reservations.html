@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestion des réservations</title>
+  </head>
+  <body>
+    <h1>Gestion des réservations</h1>
+
+    <a href="/dashboard.html">Retour au tableau de bord</a>
+
+    <h2>Ajouter une réservation</h2>
+
+    <form id="reservationForm">
+      <label for="number">Numéro du catway :</label>
+      <input type="number" id="number" required />
+
+      <label for="client">Nom du client :</label>
+      <input type="text" id="client" required />
+
+      <label for="boat">Nom du bateau :</label>
+      <input type="text" id="boat" required />
+
+      <label for="start">Date de début :</label>
+      <input type="date" id="start" required />
+
+      <label for="end">Date de fin :</label>
+      <input type="date" id="end" required />
+
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <p id="message"></p>
+
+    <h2>Liste des réservations</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Catway</th>
+          <th>Client</th>
+          <th>Bateau</th>
+          <th>Début</th>
+          <th>Fin</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="reservationList"></tbody>
+    </table>
+
+    <script src="reservations.js"></script>
+  </body>
+</html>
